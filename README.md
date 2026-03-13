@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi👋 I'm Hardik Dharajiya
 
 <!--
 **hardikdharajiya07/hardikdharajiya07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<p align="center">
+<img src="https://png.pngtree.com/thumb_back/fh260/background/20250306/pngtree-a-hand-writing-code-on-digital-interface-with-glowing-connections-symbolizing-image_17075797.jpg" width="700">
+</p>
